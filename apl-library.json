@@ -1,20 +1,20 @@
 {
-  "name": "python_neutronclient",
-  "package": "python-neutronclient",
-  "version": "1.0.0",
-  "title": "مكتبة python_neutronclient — مكتبة neutronclient للغة APL للغة APL",
-  "description": "مكتبة neutronclient للغة APL. كلمات عربية للغة APL تلف حزمة neutronclient.",
-  "entry": "python_neutronclient_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-neutronclient"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_neutronclient"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_neutronclient"
+ "name": "python_neutronclient",
+ "package": "python-neutronclient",
+ "version": "1.0.0",
+ "title": "مكتبة python_neutronclient للغة APL",
+ "description": "مكتبة neutronclient للغة APL. كلمات عربية للغة APL تلف حزمة neutronclient.",
+ "entry": "python_neutronclient_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-neutronclient"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_neutronclient"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_neutronclient"
 }
